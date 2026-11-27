@@ -437,3 +437,5 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
 @keyframes dash{to{stroke-dashoffset:0}}
 .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dash 2.4s .4s ease-out forwards}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.rise,.draw{animation:none;stroke-dashoffset:0}*{transition-duration:0s!important}}
+/* Tailwind 4 leaves buttons on the default arrow cursor. Show the hand on anything clickable. */
+button:not(:disabled),[role="button"],select,summary,label[for]{cursor:pointer}
