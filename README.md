@@ -1,6 +1,6 @@
 # Get Client Access website (Next.js)
 
-Next.js 16 (App Router) in plain JavaScript/JSX with Tailwind CSS 4, hosted on Vercel. Pages are pre-rendered at build time. One server function, `/api/contact`, emails form leads to Rex over SMTP (nodemailer).
+Next.js 16 (App Router) in plain JavaScript/JSX with Tailwind CSS 4, hosted on Render (settings in `render.yaml`). Pages are pre-rendered at build time. One server function, `/api/contact`, emails form leads to Rex over SMTP (nodemailer).
 
 This replaces the earlier React + Vite version in `../website`. For launch steps, see [DEPLOY.md](DEPLOY.md).
 
@@ -25,11 +25,11 @@ npm start                    # serves the production build locally
 - limits each IP to 5 messages per 10 minutes
 - sends the lead to `CONTACT_TO` (default `rex@getclientaccess.com`) with Reply-To set to the visitor
 
-SMTP settings are listed in `.env.example`. The password lives only on the server. If sending fails the visitor sees Rex's phone and email instead. Failures are logged in Vercel > Logs.
+SMTP settings are listed in `.env.example`. The password lives only on the server. If sending fails the visitor sees Rex's phone and email instead. Failures are logged in Render > Logs.
 
 ## Site URL and staging
 
-Social previews and the sitemap use `https://getclientaccess.com` (in `data/site.js`). Override with `NEXT_PUBLIC_SITE_URL`. Vercel preview deployments, or any build with `NEXT_PUBLIC_STAGING=1`, get `noindex` on every page and a `robots.txt` that blocks crawlers.
+Social previews and the sitemap use `https://getclientaccess.com` (in `data/site.js`). Override with `NEXT_PUBLIC_SITE_URL`. Preview deployments (Render pull request previews, Vercel previews) and any build with `NEXT_PUBLIC_STAGING=1` get `noindex` on every page and a `robots.txt` that blocks crawlers.
 
 ## Where to edit
 
@@ -49,4 +49,4 @@ Social previews and the sitemap use `https://getclientaccess.com` (in `data/site
 - `public/images/`: photos (`team-planning.webp` in the hero, `handshake.webp` beside "Why Rex doesn't sell a standard course", `sales-meeting.webp` in "How an engagement works")
 - `public/og.png`: link preview image
 
-Push to the connected GitHub branch and Vercel redeploys on its own.
+Push to `main` on GitHub and Render redeploys on its own.

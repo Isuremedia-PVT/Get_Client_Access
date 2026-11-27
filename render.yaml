@@ -1,0 +1,32 @@
+# Render Blueprint: Dashboard > New > Blueprint > pick this repo.
+# One Node web service. Pages are pre-rendered at build time and /api/contact sends form leads over SMTP.
+services:
+  - type: web
+    name: get-client-access
+    runtime: node
+    # Starter or higher for production. The free plan sleeps after 15 minutes idle,
+    # so the first visitor after a quiet spell waits close to a minute.
+    plan: starter
+    region: oregon
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
+    pullRequestPreviewsEnabled: false
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # SMTP account that sends lead emails. Render asks for these values on first deploy.
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      # Optional. Defaults to rex@getclientaccess.com. Comma-separate for more than one.
+      - key: CONTACT_TO
+        sync: false

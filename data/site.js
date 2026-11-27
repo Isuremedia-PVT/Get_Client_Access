@@ -23,8 +23,8 @@ export const approach = [
 // Used for absolute social-preview and sitemap URLs. Set NEXT_PUBLIC_SITE_URL at build time if the live domain differs.
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://getclientaccess.com";
 
-// Vercel preview deployments (and builds with NEXT_PUBLIC_STAGING=1) get noindex on every page and a robots.txt that blocks crawlers.
-export const IS_STAGING = process.env.NEXT_PUBLIC_STAGING === "1" || process.env.VERCEL_ENV === "preview";
+// Preview deployments (Vercel previews, Render pull request previews) and builds with NEXT_PUBLIC_STAGING=1 get noindex on every page and a robots.txt that blocks crawlers.
+export const IS_STAGING = process.env.NEXT_PUBLIC_STAGING === "1" || process.env.VERCEL_ENV === "preview" || process.env.IS_PULL_REQUEST === "true";
 
 // Social preview for one page. Next replaces openGraph wholesale on child pages, so the image goes in every time.
 export const pageOg = (title, description, url) => ({

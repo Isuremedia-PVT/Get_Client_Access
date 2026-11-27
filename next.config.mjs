@@ -1,4 +1,4 @@
-/** Runs on Vercel: pages are pre-rendered at build time and /api/contact runs as a server function. */
+/** Runs as a Node server (Render or Vercel): pages are pre-rendered at build time and /api/contact runs on the server. */
 
 const csp = [
   "default-src 'self'",
