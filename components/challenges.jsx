@@ -12,8 +12,8 @@ export function Challenges() {
   return (
     <section id="challenges" className="bg-[hsl(212_58%_14%)] text-background py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <h2 className="font-display text-4xl md:text-6xl font-extrabold max-w-3xl leading-[1]">The problems Rex hears about most</h2>
-        <p className="mt-5 text-lg text-white/75 max-w-2xl">Pick one to see the short version. Each links to a playbook with steps you can use with your team this week.</p>
+        <h2 className="font-display text-4xl md:text-6xl font-extrabold max-w-3xl leading-[1]">Fifteen problems almost every head of sales has.</h2>
+        <p className="mt-5 text-lg text-white/75 max-w-2xl">Pick the one that keeps you up. Each has a plain-language principle and steps you can run with your team this week.</p>
         <div className="mt-12 grid lg:grid-cols-[1.1fr_1fr] gap-8">
           <ul className="grid sm:grid-cols-2 gap-2">
             {topics.map((x) => (

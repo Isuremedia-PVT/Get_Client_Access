@@ -110,8 +110,8 @@ function Services() {
     <section id="services" className={`${SECTION} bg-[hsl(var(--muted))]`}>
       <div className={WRAP}>
         <div className="grid md:grid-cols-[1fr_auto] gap-6 md:gap-12 items-end">
-          <div><Rule /><h2 className={H2}>Services</h2></div>
-          <p className="max-w-sm text-lg leading-relaxed text-foreground/75">Most clients use two or three of these. The assessment shows which ones and in what order.</p>
+          <div><Rule /><h2 className={H2}>Five ways in. One plan.</h2></div>
+          <p className="max-w-sm text-lg leading-relaxed text-foreground/75">Most engagements combine a few of these. Which ones, and in what order, comes out of the assessment.</p>
         </div>
 
         <div className="mt-14 grid md:grid-cols-2 gap-5">
@@ -148,8 +148,8 @@ function Approach() {
       <div className={`${WRAP} grid lg:grid-cols-[0.9fr_1.1fr] gap-14 lg:gap-24 items-start`}>
         <div className="lg:sticky lg:top-32">
           <Rule />
-          <h2 className={H2}>How an engagement works</h2>
-          <p className="mt-6 text-lg leading-relaxed text-foreground/75">Every engagement follows the same four steps.</p>
+          <h2 className={H2}>Assess. Plan. Develop. Reinforce.</h2>
+          <p className="mt-6 text-lg leading-relaxed text-foreground/75">Every topic Rex works on follows the same honest logic: name the issue, apply a principle, and put it into practice with your people.</p>
           <Image src={salesMeeting} sizes="(min-width: 1280px) 500px, (min-width: 1024px) 40vw, 100vw" alt="Sales leaders reviewing pipeline charts in a meeting" className="mt-10 w-full aspect-[4/3] object-cover object-[50%_60%] rounded-[28px]" />
         </div>
         <ol className="relative">
